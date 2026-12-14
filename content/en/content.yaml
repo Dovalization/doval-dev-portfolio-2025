@@ -337,10 +337,8 @@ skills:
       title: "Reliability and infrastructure"
       icon: Settings
       items:
-        - name: "Vitest"
+        - name: "Vitest and Jest"
           desc: "Unit and integration tests"
-        - name: "Jest"
-          desc: "JavaScript testing"
         - name: "pytest"
           desc: "Python testing"
         - name: "Playwright"

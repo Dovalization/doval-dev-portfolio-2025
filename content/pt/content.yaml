@@ -329,10 +329,8 @@ skills:
       title: "Confiabilidade e infraestrutura"
       icon: Settings
       items:
-        - name: "Vitest"
+        - name: "Vitest e Jest"
           desc: "Testes unitários e de integração"
-        - name: "Jest"
-          desc: "Testes em JavaScript"
         - name: "pytest"
           desc: "Testes em Python"
         - name: "Playwright"
