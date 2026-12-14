@@ -16,6 +16,8 @@ excerpt: "Wittgenstein disse que o significado de uma palavra é seu uso na ling
 lang: pt
 ---
 
+> **Atualização, dezembro de 2026:** o interpretant mudou bastante desde este post. Hoje ele estuda como áreas acadêmicas mudam o sentido das palavras, com mais de 630 mil resumos científicos, e cada previsão é registrada no git antes da evidência existir. Este devlog fica como registro de onde o projeto começou. O estado atual está [no repositório](https://github.com/dovalization/interpretant).
+
 > "Se dizemos 'Cada palavra da linguagem designa algo', com isso não dissemos ainda nada; a não ser que tenhamos explicado exatamente que distinção queremos fazer. (Isso poderia significar que distinguimos as palavras da linguagem de palavras 'sem significado', como ocorrem numa composição dadaísta, ou de palavras como 'Ow' na exclamação de dor.) Para uma grande classe de casos de utilização da palavra 'significado' — mesmo que não para todos os casos de sua utilização — ela pode ser assim explicada: o significado de uma palavra é seu uso na linguagem."
 >
 > — Wittgenstein, *Investigações Filosóficas* §43 (1953)
