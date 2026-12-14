@@ -24,35 +24,10 @@ about:
     width: 175
     height: 175
   paragraphs:
-    - Olá! Sou Guilherme Doval e transformo grandes ideias em tecnologia na qual
-      as pessoas podem confiar.
-    - Comecei minha carreira criando mundos de jogos, onde cada decisão de
-      design moldava a experiência dos jogadores. Hoje, aplico essa mesma lógica
-      no desenvolvimento de aplicações web, onde cada escolha molda como as
-      equipes realizam seu trabalho. O que conecta esses dois mundos? Entender
-      que tecnologia não é apenas funcionalidade — é sobre criar experiências
-      que pareçam naturais para quem as usa.
-    - "Minha pesquisa de Mestrado sobre design de interface e psicologia do
-      usuário revelou algo crucial: interfaces não apenas entregam
-      funcionalidades — elas também criam significado e conexão emocional.
-      Estudei como interfaces de jogos podiam aumentar a imersão, mesmo quando
-      eram tecnicamente mais complexas. Isso me ensinou que a experiência
-      psicológica de usar um sistema importa tanto quanto sua eficiência."
-    - Essa base de pesquisa orienta como abordo cada projeto. Enquanto muitos
-      desenvolvedores focam em métricas de usabilidade, eu sei quando equilibrar
-      eficiência com engajamento. Consigo identificar quando uma decisão técnica
-      vai impactar a forma como os usuários se relacionam com o sistema, ou
-      quando a visão de um stakeholder realmente se alinha à criação de uma
-      melhor experiência.
-    - "Gerencio o processo completo: arquitetura de sistemas, implementação e
-      deploy — incluindo sistemas de IA em produção. Já entreguei integrações
-      com LLMs, workflows multi-agente, arquiteturas RAG e pipelines de
-      automação junto com as aplicações que os utilizam. O que me diferencia é
-      que consigo fazer os dois sem trocar de equipe: o trabalho de frontend e
-      os sistemas de IA por baixo."
-    - O resultado? Tecnologia que as equipes não apenas usam, mas confiam.
-      Sistemas que parecem intuitivos porque são construídos em torno de como as
-      pessoas realmente pensam e trabalham.
+    - "Olá! Sou Guilherme Doval e transformo grandes ideias em tecnologia na qual as pessoas podem confiar."
+    - "Comecei criando mundos de jogos, onde cada decisão de design moldava a experiência dos jogadores. Hoje construo aplicações web, onde cada decisão molda como as equipes trabalham. Nos dois casos, o ponto é o mesmo: a tecnologia precisa parecer natural para quem a usa."
+    - "Minha pesquisa de mestrado estudou como interfaces de jogos podiam aumentar a imersão mesmo sendo mais difíceis de usar. Ela me ensinou que a experiência de usar um sistema importa tanto quanto sua eficiência, e orienta como peso decisões técnicas contra a experiência de quem está do outro lado."
+    - "Cuido do processo completo, das conversas com stakeholders e da arquitetura até a implementação e o deploy, incluindo sistemas de IA em produção: integrações com LLMs, workflows multi-agente e RAG, junto com as interfaces que os usam."
 coreValues:
   - title: Resolver problemas reais
     text: Basear decisões em necessidades reais observadas. Reduzir a complexidade
@@ -275,117 +250,99 @@ skills:
     eficiente e amigável.
   sections:
     - key: languages
-      title: Linguagens
+      title: "Linguagens"
       icon: Code
       items:
-        - name: JavaScript/TypeScript
-          desc: A linguagem de programação da web
-        - name: SQL
-          desc: Consultas e otimização de bancos de dados
-        - name: Python
-          desc: Automação, scripts e web scraping
+        - name: "TypeScript/JavaScript"
+          desc: "Frontend e Node.js"
+        - name: "Python"
+          desc: "APIs, dados e ML"
+        - name: "SQL"
+          desc: "Modelagem e otimização de consultas"
     - key: frontend
-      title: Frontend
+      title: "Frontend"
       icon: Monitor
       items:
-        - name: React
-          desc: Biblioteca de UI baseada em componentes
-        - name: Next.js
-          desc: Framework React para produção
-        - name: Tailwind CSS
-          desc: Estilização baseada em utilitários (utility-first)
-        - name: Three.js
-          desc: Gráficos 3D com WebGL
-        - name: Framer Motion
-          desc: Animações para React
-        - name: SWR
-          desc: Busca e cache de dados em React
-        - name: React Hook Form
-          desc: Gerenciamento e validação de formulários
-        - name: Zod
-          desc: Validação de esquemas
-    - key: backend
-      title: Backend & CMS
-      icon: Server
-      items:
-        - name: Node.js
-          desc: JavaScript no servidor
-        - name: Express/Fastify
-          desc: Frameworks de APIs
-        - name: NestJS
-          desc: Framework Node.js escalável
-        - name: PostgreSQL
-          desc: Banco de dados relacional
-        - name: Prisma
-          desc: ORM moderno para Node.js
-        - name: Headless CMS
-          desc: Gerenciamento de conteúdo desacoplado
-        - name: WordPress
-          desc: Desenvolvimento em WordPress
-        - name: Supabase
-          desc: Banco de dados em tempo real
-    - key: architecture
-      title: Arquitetura
-      icon: Layers
-      items:
-        - name: Bibliotecas de Componentes
-          desc: Sistemas de UI reutilizáveis
-        - name: Design de API
-          desc: REST e GraphQL
-        - name: Otimização de Performance
-          desc: Core Web Vitals
-        - name: Design Responsivo
-          desc: Abordagem mobile-first
-    - key: devops
-      title: DevOps & testes
-      icon: Settings
-      items:
-        - name: Docker
-          desc: Containers e orquestração
-        - name: Vercel/Netlify
-          desc: Deploy serverless
-        - name: GitHub Actions
-          desc: Automação de CI/CD
-        - name: Vitest
-          desc: Testes unitários
-        - name: Playwright
-          desc: Testes end-to-end
+        - name: "React"
+          desc: "Interfaces baseadas em componentes"
+        - name: "Next.js"
+          desc: "Apps React full-stack"
+        - name: "Tailwind CSS e Radix UI"
+          desc: "Estilo acessível e consistente"
+        - name: "Zustand e TanStack Query"
+          desc: "Estado e busca de dados"
+        - name: "React Hook Form e Zod"
+          desc: "Formulários e validação"
+        - name: "PixiJS"
+          desc: "Renderização em canvas"
+        - name: "Acessibilidade"
+          desc: "WCAG e Core Web Vitals"
     - key: design
-      title: Design systems
+      title: "Produto e design"
       icon: Feather
       items:
-        - name: Figma
-          desc: Design e prototipagem
-        - name: Adobe Creative Suite
-          desc: Criação de recursos visuais
-        - name: Design Tokens
-          desc: Valores de design sistematizados
-        - name: Storybook
-          desc: Documentação de componentes
+        - name: "Figma"
+          desc: "Design e prototipação"
+        - name: "Design systems"
+          desc: "Tokens e bibliotecas de componentes"
+        - name: "Storybook"
+          desc: "Documentação de componentes"
+        - name: "Mapeamento de fluxos"
+          desc: "Do processo à interface"
+        - name: "Analytics e testes A/B"
+          desc: "Medir o que mudou"
+    - key: backend
+      title: "Backend e dados"
+      icon: Server
+      items:
+        - name: "Node.js e NestJS"
+          desc: "APIs e serviços"
+        - name: "FastAPI"
+          desc: "APIs em Python"
+        - name: "PostgreSQL"
+          desc: "Dados relacionais"
+        - name: "Redis e WebSockets"
+          desc: "Recursos em tempo real"
+        - name: "REST e GraphQL"
+          desc: "Design de APIs"
+        - name: "DVC e Prefect"
+          desc: "Pipelines de dados"
+        - name: "PyTorch"
+          desc: "Treino de modelos"
+    - key: devops
+      title: "Confiabilidade e infraestrutura"
+      icon: Settings
+      items:
+        - name: "Vitest, Jest e pytest"
+          desc: "Testes unitários e de integração"
+        - name: "Playwright"
+          desc: "Testes end-to-end"
+        - name: "GitHub Actions"
+          desc: "CI/CD"
+        - name: "Docker"
+          desc: "Containers"
+        - name: "AWS e Terraform"
+          desc: "ECS, RDS, S3, SQS como código"
+        - name: "OpenTelemetry, Prometheus e Grafana"
+          desc: "Observabilidade"
     - key: ai
-      title: IA & automação
+      title: "IA aplicada"
       icon: Bot
       items:
-        - name: Integrações com LLMs
-          desc: APIs da OpenAI, Anthropic, Gemini
-        - name: Workflows multi-agente
-          desc: Pipelines de IA orquestrados
-        - name: Arquiteturas RAG
-          desc: Geração com recuperação de contexto
-        - name: Pipelines de automação
-          desc: Processamento de dados e automação de fluxos
-        - name: Context engineering
-          desc: Design e otimização de contexto em produção
-    - key: monitoring
-      title: Monitoramento
-      icon: Activity
-      items:
-        - name: Grafana
-          desc: Monitoramento e observabilidade
-        - name: Google Analytics
-          desc: Análise de comportamento do usuário
-        - name: Lighthouse
-          desc: Auditoria de performance
+        - name: "APIs de LLM"
+          desc: "OpenAI, Anthropic, Ollama"
+        - name: "LangGraph"
+          desc: "Fluxos de agentes"
+        - name: "RAG e busca vetorial"
+          desc: "Recuperação sobre os seus dados"
+        - name: "Langfuse"
+          desc: "Rastreamento e avaliação"
+        - name: "LLM-as-judge"
+          desc: "Avaliações calibradas com rótulos humanos"
+        - name: "Revisão humana"
+          desc: "Recursos de LLM com uma pessoa no circuito"
+        - name: "Claude Code"
+          desc: "Programação com agentes"
 contact:
   title: Vamos trabalhar juntos
   description: Ajudo equipes a criar tecnologia confiável, entendendo como os

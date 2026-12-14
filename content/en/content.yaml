@@ -24,34 +24,10 @@ about:
     width: 175
     height: 175
   paragraphs:
-    - Hi! I'm Guilherme Doval—I turn ambitious visions into technology people
-      can rely on.
-    - I started out building game worlds where every design decision
-      shaped how players experienced the gameplay. Today, I build web
-      applications where every decision shapes how teams get work done. What
-      connects them? Understanding that technology isn't just about
-      functionality—it's about creating experiences that feel intuitive to the
-      people using them.
-    - "My Master's research on interface design and user psychology revealed
-      something crucial: interfaces don't just provide functionality—they create
-      meaning and emotional connection. I studied how game user interfaces could
-      increase player immersion, even when they were technically 'harder to
-      use'. This taught me that the psychological experience of using a system
-      matters as much as its efficiency."
-    - This research background changes how I approach every project. While most
-      developers optimize for usability metrics, I understand when to balance
-      efficiency with engagement. I can see when a technical decision will
-      affect how users relate to the system, or when a stakeholder's vision
-      actually aligns with creating better user experiences.
-    - "I handle the complete process: stakeholder interviews, system architecture,
-      implementation, and deployment — including AI systems in production. I've
-      shipped LLM integrations, multi-agent workflows, RAG architectures, and
-      automation pipelines alongside the user-facing applications they power.
-      What sets me apart is that I can do both without switching teams: the
-      frontend craft and the AI systems underneath."
-    - The result? Technology that teams don't just use, but rely on. Systems
-      that feel intuitive because they're built around how people naturally
-      think and work.
+    - "Hi! I'm Guilherme Doval—I turn ambitious visions into technology people can rely on."
+    - "I started out building game worlds, where every design decision shaped how players experienced the game. Today I build web applications, where every decision shapes how teams get work done. In both, the point is the same: technology should feel intuitive to the people using it."
+    - "My master's research looked at how game interfaces could increase immersion even when they were technically harder to use. It taught me that how a system feels to use matters as much as how efficient it is, and it shapes how I weigh technical decisions against the experience of the people on the other side."
+    - "I handle the whole process, from stakeholder interviews and system architecture to implementation and deployment, including AI systems in production: LLM integrations, multi-agent workflows and RAG, alongside the interfaces they power."
 coreValues:
   - title: Solve real problems
     text: Ground decisions in observed user needs. Reduce complexity so people focus
@@ -282,117 +258,99 @@ skills:
     service of creating software that is effective and user-friendly.
   sections:
     - key: languages
-      title: Languages
+      title: "Languages"
       icon: Code
       items:
-        - name: JavaScript/TypeScript
-          desc: The programming language of the web
-        - name: SQL
-          desc: Database queries & optimization
-        - name: Python
-          desc: Scripting, web scraping & automation
+        - name: "TypeScript/JavaScript"
+          desc: "Frontend and Node.js"
+        - name: "Python"
+          desc: "APIs, data and ML"
+        - name: "SQL"
+          desc: "Modeling and query tuning"
     - key: frontend
-      title: Frontend
+      title: "Frontend"
       icon: Monitor
       items:
-        - name: React
-          desc: A Component-based UI development library
-        - name: Next.js
-          desc: A React framework for production
-        - name: Tailwind CSS
-          desc: Utility-first styling
-        - name: Three.js
-          desc: 3D graphics & WebGL
-        - name: Framer Motion
-          desc: Animation library for React
-        - name: SWR
-          desc: Data fetching library for React
-        - name: React Hook Form
-          desc: Form handling & validation
-        - name: Zod
-          desc: Schema validation
-    - key: backend
-      title: Backend & CMS
-      icon: Server
-      items:
-        - name: Node.js
-          desc: Server-side JavaScript
-        - name: Express/Fastify
-          desc: API development frameworks
-        - name: NestJS
-          desc: Progressive Node.js framework
-        - name: PostgreSQL
-          desc: Relational database
-        - name: Prisma
-          desc: Next-generation ORM for Node.js
-        - name: Headless CMS
-          desc: Headless content management
-        - name: WordPress
-          desc: WordPress development
-        - name: Supabase
-          desc: Real-time database
-    - key: architecture
-      title: Architecture
-      icon: Layers
-      items:
-        - name: Component Libraries
-          desc: Reusable UI systems
-        - name: API Design
-          desc: RESTful & GraphQL
-        - name: Performance Optimization
-          desc: Core Web Vitals
-        - name: Responsive Design
-          desc: Mobile-first approach
-    - key: devops
-      title: DevOps & testing
-      icon: Settings
-      items:
-        - name: Docker
-          desc: Container orchestration
-        - name: Vercel/Netlify
-          desc: Serverless deployment
-        - name: GitHub Actions
-          desc: CI/CD automation
-        - name: Vitest
-          desc: Unit testing
-        - name: Playwright
-          desc: End-to-end testing
+        - name: "React"
+          desc: "Component-based UIs"
+        - name: "Next.js"
+          desc: "Full-stack React apps"
+        - name: "Tailwind CSS and Radix UI"
+          desc: "Accessible, consistent styling"
+        - name: "Zustand and TanStack Query"
+          desc: "State and data fetching"
+        - name: "React Hook Form and Zod"
+          desc: "Forms and validation"
+        - name: "PixiJS"
+          desc: "Canvas rendering"
+        - name: "Accessibility"
+          desc: "WCAG and Core Web Vitals"
     - key: design
-      title: Design systems
+      title: "Product and design"
       icon: Feather
       items:
-        - name: Figma
-          desc: Design & prototyping
-        - name: Adobe Creative Suite
-          desc: Visual asset creation
-        - name: Design Tokens
-          desc: Systematic design values
-        - name: Storybook
-          desc: Component documentation
+        - name: "Figma"
+          desc: "Design and prototyping"
+        - name: "Design systems"
+          desc: "Tokens and component libraries"
+        - name: "Storybook"
+          desc: "Component documentation"
+        - name: "Flow mapping"
+          desc: "From workflows to interfaces"
+        - name: "Analytics and A/B testing"
+          desc: "Measuring what changed"
+    - key: backend
+      title: "Backend and data"
+      icon: Server
+      items:
+        - name: "Node.js and NestJS"
+          desc: "APIs and services"
+        - name: "FastAPI"
+          desc: "Python APIs"
+        - name: "PostgreSQL"
+          desc: "Relational data"
+        - name: "Redis and WebSockets"
+          desc: "Real-time features"
+        - name: "REST and GraphQL"
+          desc: "API design"
+        - name: "DVC and Prefect"
+          desc: "Data pipelines"
+        - name: "PyTorch"
+          desc: "Model training"
+    - key: devops
+      title: "Reliability and infrastructure"
+      icon: Settings
+      items:
+        - name: "Vitest, Jest and pytest"
+          desc: "Unit and integration tests"
+        - name: "Playwright"
+          desc: "End-to-end tests"
+        - name: "GitHub Actions"
+          desc: "CI/CD"
+        - name: "Docker"
+          desc: "Containers"
+        - name: "AWS and Terraform"
+          desc: "ECS, RDS, S3, SQS as code"
+        - name: "OpenTelemetry, Prometheus and Grafana"
+          desc: "Observability"
     - key: ai
-      title: AI & automation
+      title: "Applied AI"
       icon: Bot
       items:
-        - name: LLM integrations
-          desc: OpenAI, Anthropic, Gemini APIs
-        - name: Multi-agent workflows
-          desc: Orchestrated AI pipelines
-        - name: RAG architectures
-          desc: Retrieval-augmented generation
-        - name: Automation pipelines
-          desc: Data processing & workflow automation
-        - name: Context engineering
-          desc: Production context design & optimization
-    - key: monitoring
-      title: Monitoring
-      icon: Activity
-      items:
-        - name: Grafana
-          desc: Monitoring & observability
-        - name: Google Analytics
-          desc: User behavior insights
-        - name: Lighthouse
-          desc: Performance auditing
+        - name: "LLM APIs"
+          desc: "OpenAI, Anthropic, Ollama"
+        - name: "LangGraph"
+          desc: "Agent workflows"
+        - name: "RAG and vector search"
+          desc: "Retrieval over your data"
+        - name: "Langfuse"
+          desc: "Tracing and evaluation"
+        - name: "LLM-as-judge"
+          desc: "Evals calibrated against human labels"
+        - name: "Human review"
+          desc: "LLM features with a person in the loop"
+        - name: "Claude Code"
+          desc: "Agentic coding"
 contact:
   title: Let's work together
   description: I help teams build technology that people rely on by understanding
