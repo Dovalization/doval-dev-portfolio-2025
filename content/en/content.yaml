@@ -110,20 +110,15 @@ work:
             gather stakeholder feedback, with extensive testing and code reviews
             to ensure team reliability.
         - title: Impact
-          body: Epicenter grew from one tool to 50+ between 2023 and 2025, and I built
-            or worked on several of the tools at its core, leading two of them. The
-            Fortnite cosmetics library, which I led from the start, became the
-            single source of truth for 20,000+ items, so art direction teams
-            stopped cross-checking sources by hand. The player admin tool replaced
-            a legacy portal that edited raw JSON. The EOS organization management
-            tool, which I led from its MVP, serves internal teams and EOS clients.
-            The chatbot release management UI lets support staff ship releases
-            without waiting on developers. I also led the migration of legacy
-            dashboards into Epicenter and built the platform's component library
-            and documentation, so other teams could build their own tools on the
-            same patterns, and defined the frontend architecture and testing
-            patterns several product teams adopted. Along the way, I mentored
-            junior engineers on system design, code review and testing.
+          body: "Epicenter grew from one tool to 50+ between 2023 and 2025.
+            Among its main tools, I led two: the Fortnite cosmetics library, now the
+            single source of truth for 20,000+ items, and the EOS organization
+            management tool, from MVP to internal teams and EOS clients.
+            Beyond those, I worked on the player admin tool, which replaced a
+            legacy portal that edited raw JSON. Across the platform, I built
+            the shared component library, defined frontend architecture and
+            testing patterns several product teams adopted, and mentored
+            junior engineers."
       stack:
         - React
         - TypeScript

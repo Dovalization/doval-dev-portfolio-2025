@@ -112,22 +112,16 @@ work:
             feedback, apoiado por testes e revisões de código para garantir
             confiabilidade.
         - title: Impacto
-          body: O Epicenter passou de uma ferramenta para mais de 50 entre 2023 e 2025,
-            e construí ou trabalhei em várias das ferramentas centrais, liderando
-            duas delas. A biblioteca de cosméticos do Fortnite, que liderei desde o
-            início, virou a fonte única de mais de 20 mil itens, e os times de
-            direção de arte deixaram de cruzar fontes à mão. A ferramenta de
-            administração de jogadores substituiu um portal legado que editava
-            JSON direto. A ferramenta de gestão de organizações da EOS, que liderei
-            desde o MVP, atende times internos e clientes da EOS. A interface de
-            gestão de releases do chatbot permite que o time de suporte publique
-            releases sem depender dos devs. Também liderei a migração de dashboards
-            legados para o Epicenter e construí a biblioteca de componentes e a
-            documentação da plataforma, para que outros times construíssem suas
-            ferramentas com os mesmos padrões, e defini os padrões de arquitetura
-            frontend e de testes adotados por vários times de produto. Nesse
-            caminho, fiz mentoria de engenheiros júnior em system design, code
-            review e testes.
+          body: "O Epicenter passou de uma ferramenta para mais de 50 entre
+            2023 e 2025. Entre as principais ferramentas, liderei duas: a
+            biblioteca de cosméticos do Fortnite, hoje a fonte única de mais
+            de 20 mil itens, e a ferramenta de gestão de organizações da EOS,
+            do MVP até times internos e clientes da EOS. Além dessas,
+            trabalhei na ferramenta de administração de jogadores, que
+            substituiu um portal legado que editava JSON direto. Na plataforma
+            como um todo, construí a biblioteca de componentes compartilhada,
+            defini padrões de arquitetura frontend e de testes adotados por
+            vários times de produto e fiz mentoria de engenheiros júnior."
       stack:
         - React
         - TypeScript
