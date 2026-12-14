@@ -30,7 +30,7 @@ const contentSchemaFields = {
       fields.text({ label: "Paragraph", multiline: true }),
       { label: "Paragraphs" },
     ),
-    quote: fields.text({ label: "Quote", multiline: true }),
+    quote: fields.text({ label: "Quote (optional)", multiline: true }),
   }),
   coreValues: fields.array(
     fields.object({

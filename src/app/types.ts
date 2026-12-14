@@ -30,7 +30,7 @@ export const AboutSchema = z.object({
     height: z.number(),
   }),
   paragraphs: z.array(z.string()),
-  quote: z.string(),
+  quote: z.string().optional(),
 });
 
 // Core Values Schema
