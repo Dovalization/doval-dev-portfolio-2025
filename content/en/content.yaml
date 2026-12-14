@@ -4,7 +4,8 @@ hero:
     alt: About Me
   headingTop: Senior Full-Stack Product Engineer
   headingAccent: Designing and building software that makes sense
-  subheading: For the people who use and rely on it.
+  subheading: I create fast, intuitive tools that reduce friction for the people
+    who use and rely on them, so teams can focus on what matters.
   ctas:
     - label: See my work
       href: "#work"
