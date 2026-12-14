@@ -23,11 +23,11 @@ The intended reader is whoever builds software and cares about whether it works 
 
 The blog runs on two parallel tracks that share intellectual substrate but are structured differently.
 
-**Essays** are argument-driven. Each one takes a claim seriously, brings evidence to bear, and reaches a conclusion that might be wrong. The format ranges from short-form data analysis (400–800 words, one finding) to rigorous original work with academic citations and reproducible methodology (1,500–3,000 words). The requirements are: an original angle, evidences the author actually engaged with, and a finding — not just an opinion.
+**Essays** are argument-driven. Each one takes a claim seriously, brings evidence to bear, and reaches a conclusion that might be wrong. The format ranges from short-form data analysis (400–800 words, one finding) to rigorous original work with academic citations and reproducible methodology (1,500–3,000 words). The requirements are: an original angle, evidence the author actually engaged with, and a finding — not just an opinion.
 
-**Devlogs** are process-oriented. Right now there is only one devlog series: Interpretant, a research project tracking the semantic drift of 30 concepts across 200 years of text using temporal word embeddings. Each entry is a technical narrative — what worked, what broke, what the data showed, what changed in the methodology. Code, corpus statistics, visualizations, failure modes.
+**Devlogs** are process-oriented. Right now there is only one devlog series: Interpretant, a research project on how academic fields change what words mean, across 630,000+ research abstracts, with every prediction committed to git before the evidence exists. Each entry is a technical narrative — what worked, what broke, what the data showed, what changed in the methodology. Code, corpus statistics, visualizations, failure modes.
 
-The two tracks cross-link deliberately. The essays articulate the conceptual framing while the devlogs show the empirical machinery behind it. Eventually the devlog series will generate enough data to write a genuine Tier 1 research essay — the devlogs will be the methodology record.
+The two tracks cross-link deliberately. The essays articulate the conceptual framing while the devlogs show the empirical machinery behind it. Eventually the devlog series will generate enough data for a full research essay — the devlogs will be the methodology record.
 
 ---
 
@@ -47,20 +47,6 @@ Content is organized into five pillars. A pillar isn't just a tag — it's a sus
 
 ---
 
-## Three tiers
-
-Within the essay track, posts are classified by depth and scope.
-
-**Tier 1** is original analysis: attempted replication of research, academic citations, reproducible methodology, a finding that required original work to produce. These take the longest and publish least often.
-
-**Tier 2** is a single finding: one claim, one dataset, one conclusion. Short (400–800 words), high data density, no filler. The format is: claim → data → methodology → finding. You should be able to reproduce it.
-
-**Tier 3** is a technical breakdown or design insight: practitioner-level depth on a specific decision, pattern, or tradeoff. Real code or data where relevant. 800–1,500 words.
-
-Devlogs exist outside of the tier system. They're a different format with different goals.
-
----
-
 ## Where to start
 
 Depending on what you're looking for:
@@ -69,13 +55,13 @@ Depending on what you're looking for:
 
 **If you follow AI labor market research** — read [How Anthropic Measures AI Exposure](/en/blog/how-anthropic-measures-ai-exposure). It documents what the Anthropic paper actually measured, what's publicly reproducible, where the chain of evidence breaks, and what the replication gap reveals about measurement infrastructure.
 
-**If you're interested in how language and meaning work** — start with [Interpretant Devlog 01](/en/blog/interpretant-devlog-01). It explains the research project, the corpus (240 books, 27 million words, 200 years), and the methodology for tracking semantic drift over time. Wittgenstein in the introduction, TWEC in the methodology section.
+**If you're interested in how language and meaning work** — start with [Interpretant Devlog 01](/en/blog/interpretant-devlog-01). It explains where the research project started: the question, the first corpus and the first methodology for tracking semantic drift. Wittgenstein in the introduction, TWEC in the methodology section. The current state of the project is in [the repository](https://github.com/dovalization/interpretant).
 
 ---
 
 ## How it's built
 
-The blog previously ran on Ghost CMS at a separate subdomain. Ghost has no multilingual support, and a blog living at `blog.doval.dev` wasn't contributing anything to the portfolio it was supposed to complement. Moving it in-house meant it would live at `doval.dev/en/blog/[slug]`, get proper i18n routing, and become a showcase piece for the frontend skills I claim on my resume.
+The blog previously ran on Ghost CMS at a separate subdomain. Ghost has no multilingual support, and a blog living at `blog.doval.dev` wasn't contributing anything to the portfolio it was supposed to complement. Moving it in-house meant it would live at `doval.dev/en/blog/[slug]`, get proper i18n routing, and become a working example of my frontend work.
 
 The stack is deliberately minimal: `gray-matter` parses frontmatter, `next-mdx-remote/rsc` compiles markdown to React server components, a small rehype pipeline handles syntax highlighting, heading anchors, and image unwrapping, and Zod validates frontmatter at parse time. No database, no CMS API, no runtime fetching — posts are `.md` files committed alongside the code. Publishing is a `status: draft` → `status: published` change in frontmatter followed by a push to Vercel.
 

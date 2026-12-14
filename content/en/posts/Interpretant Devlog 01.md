@@ -16,13 +16,15 @@ excerpt: "Wittgenstein said the meaning of a word is its use in the language. Th
 lang: en
 ---
 
+> **Update, December 2026:** interpretant has changed a lot since this post. It now studies how academic fields change what words mean, across 630,000+ research abstracts, and every prediction is committed to git before the evidence exists. This devlog stays as the record of where the project started. The current state is in [the repository](https://github.com/dovalization/interpretant).
+
 > "If we say 'Every word in language signifies something' we have so far said nothing whatever; unless we have explained exactly what distinction we wish to make. For a large class of cases—though not for all—in which we employ the word 'meaning' it can be defined thus: the meaning of a word is its use in the language."
 >
 > — Wittgenstein, *Philosophical Investigations* §43 (1953)
 
 The meaning of a word changes over time. "Network" in 1950 meant something to a communication engineer — in 1980 it meant something to a sociologist — in 2015 it meant something to a machine learning researcher. These aren't the same word being applied to different things — the concept itself has drifted, carrying different assumptions, different neighbours, different implications each time.
 
-I've been sitting with this observation for a while, mostly because I work at the intersection of design, technology, and I'm an avid reader. I keep noticing how the same terms — representation, agent, model, affordance, intelligence — circulate across disciplines as if they mean the same thing, when they clearly don't.
+I've been sitting with this observation for a while, mostly because I work at the intersection of design and technology, and I'm an avid reader. I keep noticing how the same terms — representation, agent, model, affordance, intelligence — circulate across disciplines as if they mean the same thing, when they clearly don't.
 
 So I started building interpretant — a tool for tracing semantic drift across the written record of the last 200 years. The name comes from Peirce: the interpretant is the third element of the sign relation, the meaning a sign produces in a mind. Not fixed or arbitrary — contextual, relational and always in motion.
 

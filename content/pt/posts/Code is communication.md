@@ -15,7 +15,7 @@ excerpt: "Pesquisadores puseram o mesmo código confuso na frente de humanos con
 lang: pt
 ---
 
-Sabe o que pesquisadores descobriram quando puseram o mesmo trecho de código confuso na frente de humanos conectados a sensores de EEG e de modelos de linguagem medindo perplexidade? Os picos de confusão apareceram no mesmo lugar, na mesma amplitude. Não foi um achado isolado — trabalhos anteriores já mostravam que código de maior perplexidade reduz a precisão humana (Casalnuovo et al., 2020), e que a perplexidade de um token prevê linearmente quanto tempo levamos para lê-lo (Goodkind & Bicknell, 2018).
+Sabe o que pesquisadores descobriram quando puseram o mesmo trecho de código confuso na frente de programadores com a atividade cerebral registrada por EEG e de modelos de linguagem medindo perplexidade? Os picos de perplexidade do modelo coincidiram com os sinais de confusão dos humanos, no local e na amplitude. Não foi um achado isolado — trabalhos anteriores já mostravam que código mais surpreendente leva mais tempo para ser entendido corretamente (Casalnuovo et al., 2020) e, na leitura de textos comuns, que o quanto uma palavra surpreende prevê quanto tempo levamos para lê-la (Goodkind & Bicknell, 2018).
 
 A máquina se confunde com o mesmo código que confunde você.
 
@@ -32,7 +32,7 @@ Abelson e Sussman chegaram à mesma conclusão no mesmo ano: "Programas devem se
 
 Citamos essas frases há quarenta anos. Mas a implicação mais profunda ficou em segundo plano.
 
-Peter Naur foi mais direto. Em "Programming as Theory Building" (1985), disse que o programa não é o artefato. O programa é a *teoria* — o entendimento compartilhado que existe nas mentes das pessoas que o construíram. O código-fonte é uma *representação com perdas* dessa teoria. Quando a equipe se dispersa, a teoria morre. Reconstruí-la a partir da documentação é, nas palavras de Naur, **estritamente impossível.**
+Peter Naur foi mais direto. Em "Programming as Theory Building" (1985), disse que o programa não é o artefato. O programa é a *teoria* — o entendimento compartilhado que existe nas mentes das pessoas que o construíram. O texto e a documentação são secundários; nos nossos termos, um *registro com perdas* dessa teoria. Quando a equipe que detém a teoria se desfaz, o programa morre. Reconstruí-la a partir da documentação é, nas palavras de Naur, **estritamente impossível.**
 
 Se Naur estiver correto, então cada prática de código limpo é uma estratégia para minimizar essa perda — para manter a teoria do sistema transmissível ao longo do tempo e das equipes. Nomear bem é como você condensa os conceitos da teoria em identificadores, e as revisões de código são como você verifica se a teoria de uma mente foi transferida com sucesso para outra.
 
@@ -48,13 +48,13 @@ Modelos de linguagem de grande escala são treinados em código escrito por huma
 
 E os dados apontam para uma resposta: isso acontece.
 
-Nomes de identificadores compõem aproximadamente 70% do código-fonte (Hilton & Hermans, PPIG 2017) — são o ato comunicativo dominante na programação. Wang et al. (2024) testaram o que acontece quando esses nomes são despojados de seu conteúdo semântico. Eles criaram versões de código com nomes de variáveis, métodos e funções anonimizados ou enganosos, depois mediram o desempenho do modelo em tarefas de análise. Em Python, anonimizar os três tipos de nomes derrubou a precisão para 23,73%. Código perfeitamente compreensível com nomes significativos tornou-se quase impossível de entender com nomes sem sentido — para o modelo.
+Nomes de identificadores compõem cerca de 72% dos caracteres do código-fonte, embora só um terço dos tokens (Deißenböck & Pizka, 2005, citados por Hilton & Hermans, PPIG 2017) — são o ato comunicativo dominante na programação. Wang et al. (2024) testaram o que acontece quando esses nomes são despojados de seu conteúdo semântico. Eles criaram versões de código com nomes de variáveis, métodos e funções anonimizados ou enganosos, depois mediram o desempenho do modelo em busca de código. Em Python, anonimizar os três tipos de nomes derrubou a pontuação do modelo de 68,17% para 23,73%. Código com que o modelo lidava bem com nomes significativos ficou muito mais difícil para ele quando os nomes deixaram de dizer algo.
 
 Jain et al. (ICLR 2024) realizaram um experimento complementar: limpar dados de treinamento renomeando variáveis com nomes descritivos, modularizando funções complexas e inserindo comentários de planejamento em linguagem natural. Resultado: melhoria direta na qualidade de geração de código dos LLMs. Tornar o código mais legível melhorou a capacidade dos modelos de trabalhar com ele.
 
-Um estudo de 2025 (arXiv 2508.11958) descobriu que mais de 85% dos code smells nos dados de treinamento se propagam para as saídas dos LLMs — e que limpar os dados de treinamento para legibilidade eliminou a propagação enquanto melhorou o desempenho.
+Um estudo de 2025 (Xue et al., arXiv 2508.11958) estimou que mais de 85% dos code smells nos dados de treinamento se propagam para as saídas dos LLMs — e que treinar com uma versão limpa reduziu os code smells no código gerado em 61% a 83%, com uma melhora modesta no desempenho.
 
-Dois estudos de 2025–2026 levam a convergência ainda mais longe. O EyeLayer (ICPC 2026) incorporou padrões de fixação ocular humana em modelos de sumarização de código e alcançou ganhos de até 13,17% no BLEU-4. O HumanLLM (FSE 2025) aplicou enriquecimento de dados com trajetórias de rastreamento ocular e alcançou +7,16 no CodeBLEU. A atenção humana durante a leitura de código é agora um sinal de treinamento literal — onde programadores olham quando leem código melhora diretamente o que os modelos produzem.
+Dois estudos de 2025–2026 levam a convergência ainda mais longe. O EyeLayer (ICPC 2026) incorporou padrões de fixação ocular humana em modelos de sumarização de código e alcançou ganhos de até 13,17% no BLEU-4. O HumanLLM (FSE 2025) incorporou dados enriquecidos de rastreamento ocular ao ajuste fino do modelo e alcançou +7,16 no CodeBLEU. A atenção humana durante a leitura de código é agora um sinal de treinamento literal — onde programadores olham quando leem código melhora diretamente o que os modelos produzem.
 
 ---
 
@@ -66,7 +66,7 @@ Nomes descritivos se tokenizam em subpalavras significativas. `calculateTotalPri
 
 Funções bem decompostas têm fluxo de dados mais claro. Tanto humanos quanto LLMs se degradam diante de código profundamente aninhado e de alta complexidade — humanos por causa dos limites da memória de trabalho e modelos porque otimizam localmente sem considerar o contexto global.
 
-A hipótese da naturalidade (Hindle et al., ICSE 2012) mediu isso quantitativamente: código é ainda mais repetitivo e previsível do que a linguagem natural. As convenções que tornam o código legível — nomenclatura consistente, padrões familiares, estruturas claras — são exatamente o que torna o código **de baixo ruído**. Código de alta qualidade é estatisticamente mais fácil de prever porque é mais convencional.
+Hindle et al. (ICSE 2012) mostraram isso quantitativamente: código é ainda mais repetitivo e previsível do que a linguagem natural. As convenções que tornam o código legível — nomenclatura consistente, padrões familiares, estruturas claras — provavelmente são o que torna o código **de baixo ruído**. Código de alta qualidade seria, então, estatisticamente mais fácil de prever porque é mais convencional.
 
 Aqui fica interessante. LLMs leem esquerda-direita. Nós não — escaneamos, reconhecemos padrões na estrutura, saltamos. Docstrings verbosas e anotações de tipo explícitas ajudam modelos; um leitor experiente pula. As diferenças são reais.
 
@@ -90,7 +90,7 @@ Se legibilidade humana e legibilidade para modelos convergem, então nomear deix
 
 A revisão de código ganha um novo eixo: quanto significado está contido nos nomes? Um comentário apontando um nome ambíguo não é preferência subjetiva. É identificar algo que vai prejudicar cada leitor — humano ou máquina — enquanto aquele código existir.
 
-Para quem usa ferramentas de IA, tem mais: o codebase que mantemos é dado de treinamento. Aquele achado dos 85% de code smells opera nas duas direções — código limpo gera sugestões limpas; código ambíguo gera mais do mesmo. Não é razão para entrar em pânico com a dívida técnica. É razão para tratar convenções de nomenclatura como trabalho com efeitos mensuráveis, não só em manutenibilidade, mas na qualidade de tudo que o modelo vai sugerir depois.
+Para quem usa ferramentas de IA, tem mais: o codebase que mantemos é dado de treinamento. Aquele achado da propagação de code smells opera nas duas direções — código limpo gera sugestões limpas; código ambíguo gera mais do mesmo. Não é razão para entrar em pânico com a dívida técnica. É razão para tratar convenções de nomenclatura como trabalho com efeitos mensuráveis, não só em manutenibilidade, mas na qualidade de tudo que o modelo vai sugerir depois.
 
 Knuth disse que programas são obras literárias destinadas a leitores humanos. O que ele não poderia ter antecipado é que uma nova classe de leitores chegaria para lhe dar razão.
 
@@ -102,23 +102,24 @@ Knuth disse que programas são obras literárias destinadas a leitores humanos. 
 
 - [Casalnuovo et al. (2020). *Does surprisal predict code comprehension difficulty?* CogSci.](https://cognitivesciencesociety.org/cogsci20/papers/0102/0102.pdf)
 - [Goodkind & Bicknell (2018). *Predictive power of word surprisal for reading times is a linear function of language model quality.* CMCL.](https://aclanthology.org/W18-0102/)
-- [Anônimo (2026). *How do humans and LLMs process confusing code?* ICPC.](https://arxiv.org/abs/2508.18547)
+- [Abdelsalam, Peitek, Maurer, Toneva & Apel (2026). *How do humans and LLMs process confusing code?* ICSE.](https://arxiv.org/abs/2508.18547)
 
 **Nomenclatura e desempenho de LLMs**
 
 - [Wang et al. (2024). *How does naming affect LLMs on code analysis tasks?*](https://arxiv.org/abs/2307.12488)
 - [Jain et al. (2024). *LLM-assisted code cleaning for training accurate code generators.* ICLR.](https://arxiv.org/abs/2311.14904)
-- Anônimo (2025). *Clean code, better models.* [arXiv:2508.11958](https://arxiv.org/abs/2508.11958)
+- Xue, Zhang, Gao, Hu, Gao, Xia & Li (2025). *Clean code, better models.* [arXiv:2508.11958](https://arxiv.org/abs/2508.11958)
 
 **Atenção humana e LLMs**
 
-- [Anônimo (2026). *EyeLayer: human eye-gaze augmentation for code summarization.* ICPC.](https://arxiv.org/abs/2602.22368)
+- [Zhang, Zhang, Leach & Huang (2026). *EyeLayer: human eye-gaze augmentation for code summarization.* ICPC.](https://arxiv.org/abs/2602.22368)
 - [Zhang et al. (2025). *Enhancing code LLM training with programmer attention.* FSE.](https://arxiv.org/abs/2503.14936)
 
 **Naturalidade e legibilidade**
 
 - [Hindle et al. (2016). *On the naturalness of software.* CACM.](https://dl.acm.org/doi/10.1145/2902362)
 - [Hilton & Hermans (2017). *Naming guidelines for professional programmers.* PPIG.](https://ppig.org/files/2017-PPIG-28th-hilton.pdf)
+- [Deißenböck & Pizka (2005). *Concise and consistent naming.* IWPC.](https://wwwbroy.in.tum.de/publ/papers/deissenboeck_pizka_identifier_naming.pdf)
 
 **Textos clássicos**
 

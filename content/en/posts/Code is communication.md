@@ -15,7 +15,7 @@ excerpt: "Researchers put the same confusing code in front of humans wired to EE
 lang: en
 ---
 
-Researchers put the same confusing code in front of two very different readers — humans wired to EEG sensors, and language models measuring perplexity. The confusion spikes appeared in the same place, at the same amplitude. They ran this with high-entropy snippets — constructs where meaning is hard to predict from form — and the two instruments agreed. It wasn't an isolated finding — prior work had already shown that higher-perplexity code lowers human accuracy (Casalnuovo et al., 2020), and that a token's perplexity linearly predicts how long we take to read it (Goodkind & Bicknell, 2018).
+Researchers put the same confusing code in front of two very different readers: programmers whose brain activity was recorded with EEG, and language models measuring perplexity. The model's perplexity spikes lined up with the humans' confusion signals, in both location and amplitude. They ran this with "atoms of confusion", small code patterns known to trip programmers up. It wasn't an isolated finding — prior work had already shown that more surprising code takes programmers longer to answer correctly (Casalnuovo et al., 2020), and, in reading ordinary text, that how surprising a word is predicts how long we take to read it (Goodkind & Bicknell, 2018).
 
 The machine gets confused by the same code that confuses you.
 
@@ -32,7 +32,7 @@ Abelson and Sussman said the same thing that year: "Programs must be written for
 
 We have been quoting these lines for forty years. The deeper implication has stayed in the background.
 
-Naur was more direct. In "Programming as Theory Building" (1985), he said the program is not the artifact. The program is the *theory* — the shared understanding that exists in the minds of the people who built it. Source code is a *lossy representation* of that theory. When the team disperses, the theory dies. Rebuilding from documentation alone is, in his words, **strictly impossible.**
+Naur was more direct. In "Programming as Theory Building" (1985), he said the program is not the artifact. The program is the *theory* — the shared understanding that exists in the minds of the people who built it. The text and its documentation are secondary; in our terms, a *lossy record* of that theory. When the team that holds the theory is dissolved, the program dies. Rebuilding from documentation alone is, in his words, **strictly impossible.**
 
 If Naur is correct, then every clean code practice is a strategy for minimizing that loss — to keep the theory of the system transmissible across time and teams. Meaningful naming is how you compress the theory's concepts into identifiers, and code reviews are how you verify that one mind's theory transferred successfully to another's.
 
@@ -48,13 +48,13 @@ Large language models are trained on human-written code. They learn by predictin
 
 And the data points to an answer: It does.
 
-Identifier names make up approximately 70% of source code (Hilton & Hermans, PPIG 2017) — they are the dominant communicative act in programming. Wang et al. (2024) tested what happens when those names are stripped of their semantic content. They created versions of code with anonymized or misleading variable, method, and function names, then measured model performance on analysis tasks. In Python, anonymizing all three types of names dropped accuracy to 23.73%. Code that was perfectly comprehensible with meaningful names became nearly impossible to understand with meaningless ones — to the model.
+Identifier names make up about 72% of the characters in source code, though only a third of its tokens (Deißenböck & Pizka, 2005, cited by Hilton & Hermans, PPIG 2017) — they are the dominant communicative act in programming. Wang et al. (2024) tested what happens when those names are stripped of their semantic content. They created versions of code with anonymized or misleading variable, method, and function names, then measured model performance on code search. In Python, anonymizing all three types of names dropped the model's score from 68.17% to 23.73%. Code the model handled well with meaningful names became far harder for it once the names carried no meaning.
 
 Jain et al. (ICLR 2024) ran a complementary experiment: cleaning training data by renaming variables descriptively, modularizing complex functions, and inserting natural-language planning comments. Result: direct improvement in LLM code generation quality. Making code more readable made models better at working with it.
 
-A 2025 study (arXiv 2508.11958) found that more than 85% of code smells in training data propagate into LLM outputs — and that cleaning training data for readability eliminated the propagation while improving downstream performance.
+A 2025 study (Xue et al., arXiv 2508.11958) estimated that more than 85% of the code smells in training data propagate into LLM outputs — and that fine-tuning on a cleaned version cut smells in generated code by 61–83% while modestly improving downstream performance.
 
-Two 2025–2026 studies push the convergence further. EyeLayer (ICPC 2026) fed human eye-gaze patterns into LLM-based code summarization and achieved gains of up to 13.17% on BLEU-4. HumanLLM (FSE 2025) applied eye-tracking path augmentation and achieved +7.16 in CodeBLEU. Human attention during code reading is now a literal training signal — where programmers look when they read code directly improves what models produce.
+Two 2025–2026 studies push the convergence further. EyeLayer (ICPC 2026) fed human eye-gaze patterns into LLM-based code summarization and achieved gains of up to 13.17% on BLEU-4. HumanLLM (FSE 2025) folded augmented eye-tracking data into model fine-tuning and achieved +7.16 in CodeBLEU. Human attention during code reading is now a literal training signal — where programmers look when they read code directly improves what models produce.
 
 ---
 
@@ -66,7 +66,7 @@ Descriptive names tokenize into meaningful subwords. `calculateTotalPrice` becom
 
 Well-decomposed functions have clearer data flow. Both humans and LLMs degrade on deeply nested, high-complexity code — humans because of working memory limits and models because they optimize locally without accounting for global context.
 
-The naturalness hypothesis (Hindle et al., ICSE 2012) measured this quantitatively: code is even more repetitive and predictable than natural language. The conventions that make code readable — consistent naming, standard patterns, familiar structures — are exactly what makes code **low-noise**. High-quality code is statistically easier to predict because it is more conventional.
+Hindle et al. (ICSE 2012) showed this quantitatively: code is even more repetitive and predictable than natural language. The conventions that make code readable — consistent naming, standard patterns, familiar structures — are plausibly what makes code **low-noise**. High-quality code would then be statistically easier to predict because it is more conventional.
 
 This is where it gets interesting. LLMs read left-to-right. We don't — we scan, pattern-match on structure, jump around. Verbose docstrings and explicit type annotations help models; an experienced human reader skips them. The differences are real.
 
@@ -90,7 +90,7 @@ If human readability and model readability converge, naming stops being a matter
 
 Code review gains a new axis: how much meaning is packed into the names? A comment flagging an ambiguous name is not subjective preference. It's identifying something that will impair every reader — human or machine — for as long as that code exists.
 
-For teams using AI tools, there's more: the codebase we maintain is training data. That 85% code smell propagation finding runs in both directions — clean code generates clean suggestions; ambiguous code generates more of the same. This isn't a reason to panic about technical debt. It's a reason to treat naming conventions as work with measurable downstream effects, not just on maintainability, but on the quality of everything the model suggests next.
+For teams using AI tools, there's more: the codebase we maintain is training data. That code smell propagation finding runs in both directions — clean code generates clean suggestions; ambiguous code generates more of the same. This isn't a reason to panic about technical debt. It's a reason to treat naming conventions as work with measurable downstream effects, not just on maintainability, but on the quality of everything the model suggests next.
 
 Knuth said programs are works of literature addressed to human readers. What he could not have anticipated is that a new class of readers would arrive and prove him right.
 
@@ -102,23 +102,24 @@ Knuth said programs are works of literature addressed to human readers. What he 
 
 - [Casalnuovo et al. (2020). *Does surprisal predict code comprehension difficulty?* CogSci.](https://cognitivesciencesociety.org/cogsci20/papers/0102/0102.pdf)
 - [Goodkind & Bicknell (2018). *Predictive power of word surprisal for reading times is a linear function of language model quality.* CMCL.](https://aclanthology.org/W18-0102/)
-- [Anonymous (2026). *How do humans and LLMs process confusing code?* ICPC.](https://arxiv.org/abs/2508.18547)
+- [Abdelsalam, Peitek, Maurer, Toneva & Apel (2026). *How do humans and LLMs process confusing code?* ICSE.](https://arxiv.org/abs/2508.18547)
 
 **Naming and LLM performance**
 
 - [Wang et al. (2024). *How does naming affect LLMs on code analysis tasks?*](https://arxiv.org/abs/2307.12488)
 - [Jain et al. (2024). *LLM-assisted code cleaning for training accurate code generators.* ICLR.](https://arxiv.org/abs/2311.14904)
-- Anonymous (2025). *Clean code, better models.* [arXiv:2508.11958](https://arxiv.org/abs/2508.11958)
+- Xue, Zhang, Gao, Hu, Gao, Xia & Li (2025). *Clean code, better models.* [arXiv:2508.11958](https://arxiv.org/abs/2508.11958)
 
 **Human attention and LLMs**
 
-- [Anonymous (2026). *EyeLayer: human eye-gaze augmentation for code summarization.* ICPC.](https://arxiv.org/abs/2602.22368)
+- [Zhang, Zhang, Leach & Huang (2026). *EyeLayer: human eye-gaze augmentation for code summarization.* ICPC.](https://arxiv.org/abs/2602.22368)
 - [Zhang et al. (2025). *Enhancing code LLM training with programmer attention.* FSE.](https://arxiv.org/abs/2503.14936)
 
 **Naturalness and readability**
 
 - [Hindle et al. (2016). *On the naturalness of software.* CACM.](https://dl.acm.org/doi/10.1145/2902362)
 - [Hilton & Hermans (2017). *Naming guidelines for professional programmers.* PPIG.](https://ppig.org/files/2017-PPIG-28th-hilton.pdf)
+- [Deißenböck & Pizka (2005). *Concise and consistent naming.* IWPC.](https://wwwbroy.in.tum.de/publ/papers/deissenboeck_pizka_identifier_naming.pdf)
 
 **Classic texts**
 

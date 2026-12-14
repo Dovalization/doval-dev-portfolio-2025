@@ -28,12 +28,9 @@ I built a concrete example of this while solving a minor parenting problem. My s
 
 The app has a web interface. Web interfaces make HTTP requests. HTTP requests can be inspected.
 
-I opened Chrome DevTools, logged into the web app, and watched the Network tab. Within a few minutes the pattern was obvious: every action fired a `POST` to `/services/gateway.php` with a JSON body in the form `{"class": "...", "method": "...", "parameters": {...}}`. A classic RPC-over-HTTP design — no REST, no GraphQL, just a single endpoint that dispatches by method name.
+I opened Chrome DevTools, logged into the web app, and watched the Network tab. Within a few minutes the pattern was obvious: every action fired a `POST` to a single endpoint, with a JSON body naming a class, a method and its parameters. A classic RPC-over-HTTP design — no REST, no GraphQL, just one endpoint that dispatches by method name.
 
-Login posts credentials to a separate endpoint. The response includes a `registerCode` — a school identifier used in every subsequent request. From there, the notification API is two calls:
-
-1. `getNotificationContactsV2` — returns the list of channels (one per teacher or group)
-2. `getNotificationsV2` — given a channel ID, returns the messages
+Login returns a school identifier that goes into every later request. From there, the notification API is two calls: one returns the list of channels (one per teacher or group), and the other, given a channel, returns its messages.
 
 Each message has a `mimeType` field: `text/plain`, `application/pdf`, or `image/*`. The school sends all three.
 
@@ -41,24 +38,9 @@ Each message has a `mimeType` field: `text/plain`, `application/pdf`, or `image/
 
 ## An Unexpected Finding
 
-A few headers were required to get valid responses:
+While mapping the API, I also found a problem in how the app handles encryption: the protection meant for parent and student data can be switched off by the client. I'm leaving the details out until the vendor has fixed it, because this app carries children's messages, photos and medical records.
 
-```
-Content-Type: application/octet-stream
-No-Crypt: true
-Request-Type: parents
-Use-UTF8: true
-```
-
-The `No-Crypt: true` header was the interesting one — and not in a good way.
-
-The app has an encrypted transport mode. This header disables it. The server accepts the instruction without question and returns plain JSON. The client controls whether encryption happens.
-
-This is a significant design flaw. Proper transport encryption is server-enforced: the server decides whether to encrypt, and the client has no say. When the client can opt out by sending a header, the encryption is theater. Any attacker who intercepts the connection and knows this header — discoverable in minutes from DevTools — gets plaintext data without breaking anything. No key required.
-
-All the parent and student data flowing through this app: messages, photos, medical records, contact information, pickup authorizations. Accessible in plaintext to anyone on the same network who knows to send one header. The school presumably thinks the data is encrypted. It is not, for anyone who asks nicely.
-
-I am reporting this to the vendor. If you build apps that handle children's data: server-enforced encryption is not optional.
+If you build apps that handle children's data: encryption has to be enforced by the server, never left to the client.
 
 ---
 
@@ -172,13 +154,13 @@ Found 2 new message(s) from school
 Classifying with LLM...
 
 Actionable requests (1 found):
-  [Vicente] Bring diapers (due: 2026-04-17)
+  [School] Bring diapers (due: 2026-04-17)
     Good afternoon! We're running low on diapers...
 
 Created 1 Todoist task
 ```
 
-The other message — a photo of Vicente doing something with paint — produced `is_actionable: false` and was correctly ignored.
+The other message — a photo of my son doing something with paint — produced `is_actionable: false` and was correctly ignored.
 
 ---
 
@@ -186,7 +168,7 @@ The other message — a photo of Vicente doing something with paint — produced
 
 The interesting thing about this project is not the scraping. Reverse engineering an RPC API from DevTools is a half-hour exercise. The interesting part is the hybrid design: where the LLM responsibility ends and the code responsibility begins.
 
-The LLM reads the message and understands that "send a mother-son photo by Friday" is a deadline. It understands that "bring diapers" is a request directed at parents and not a general announcement. It understands that a photo of Vicente painting is not something we need to act on. This is language understanding — the LLM's actual domain.
+The LLM reads the message and understands that "send a mother-son photo by Friday" is a deadline. It understands that "bring diapers" is a request directed at parents and not a general announcement. It understands that a photo of him painting is not something we need to act on. This is language understanding — the LLM's actual domain.
 
 The LLM does not decide which dates are in the future. It does not decide whether two tasks are semantically equivalent. It does not decide whether a watermark should be advanced. These are reasoning operations on structured data. Code is better at them, runs faster, costs nothing per token, and produces the same answer every time.
 

@@ -25,9 +25,9 @@ O blog funciona em duas trilhas paralelas que compartilham substrato intelectual
 
 **Ensaios** são orientados por argumento. Cada um leva uma afirmação a sério, traz evidências e chega a uma conclusão que pode estar errada. O formato varia de análises curtas (400–800 palavras, um achado) até trabalho original rigoroso com referências acadêmicas e metodologia reproduzível (1.500–3.000 palavras). Os requisitos são: um ângulo original, evidência com a qual o autor de fato se engajou, e um achado — não apenas uma opinião.
 
-**Devlogs** são orientados por processo. Por ora existe apenas uma série de devlogs: o Interpretant, um projeto de pesquisa que rastreia a deriva semântica de 30 conceitos ao longo de 200 anos de texto usando word embeddings temporais. Cada entrada é uma narrativa técnica — o que funcionou, o que quebrou, o que os dados mostraram, o que mudou na metodologia. Código, estatísticas de corpus, visualizações, modos de falha.
+**Devlogs** são orientados por processo. Por ora existe apenas uma série de devlogs: o Interpretant, um projeto de pesquisa sobre como áreas acadêmicas mudam o sentido das palavras, com mais de 630 mil resumos científicos e cada previsão registrada no git antes da evidência existir. Cada entrada é uma narrativa técnica — o que funcionou, o que quebrou, o que os dados mostraram, o que mudou na metodologia. Código, estatísticas de corpus, visualizações, modos de falha.
 
-As duas trilhas se interligam deliberadamente. Os ensaios articulam o enquadramento conceitual enquanto os devlogs mostram a maquinaria empírica por trás. Com o tempo, a série de devlogs vai gerar dados suficientes para um ensaio Tier 1 de pesquisa genuína — os devlogs serão o registro metodológico.
+As duas trilhas se interligam deliberadamente. Os ensaios articulam o enquadramento conceitual enquanto os devlogs mostram a maquinaria empírica por trás. Com o tempo, a série de devlogs vai gerar dados suficientes para um ensaio de pesquisa completo — os devlogs serão o registro metodológico.
 
 ---
 
@@ -47,20 +47,6 @@ O conteúdo está organizado em cinco pilares. Um pilar não é apenas uma tag �
 
 ---
 
-## Três tiers
-
-Dentro da trilha de ensaios, os posts são classificados por profundidade e escopo.
-
-**Tier 1** é análise original: replicação tentada de pesquisas, referências acadêmicas, metodologia reproduzível, um achado que exigiu trabalho original para produzir. São os que levam mais tempo e saem com menor frequência.
-
-**Tier 2** é um único achado: uma afirmação, um conjunto de dados, uma conclusão. Curto (400–800 palavras), alta densidade de informação, sem rodeios. O formato é: afirmação → dados → metodologia → achado. Deve ser reproduzível.
-
-**Tier 3** é um detalhamento técnico ou insight de design: profundidade de profissional em uma decisão, padrão ou tradeoff específico. Código ou dados reais quando relevante. 800–1.500 palavras.
-
-Devlogs existem fora do sistema de tiers. São um formato diferente com objetivos diferentes.
-
----
-
 ## Por onde começar
 
 Dependendo do que você está procurando:
@@ -69,7 +55,7 @@ Dependendo do que você está procurando:
 
 **Se você acompanha pesquisas sobre IA e mercado de trabalho** — leia [Como a Anthropic Mede a Exposição da IA](/pt/blog/how-anthropic-measures-ai-exposure). O texto documenta o que o paper da Anthropic realmente mediu, o que é publicamente reproduzível, onde a cadeia de evidências se rompe, e o que a lacuna de replicação revela sobre infraestrutura de medição.
 
-**Se você se interessa por linguagem e significado** — comece com o [Interpretant Devlog 01](/pt/blog/interpretant-devlog-01). Explica o projeto de pesquisa, o corpus (240 livros, 27 milhões de palavras, 200 anos) e a metodologia para rastrear deriva semântica ao longo do tempo. Wittgenstein na introdução, TWEC na seção de metodologia.
+**Se você se interessa por linguagem e significado** — comece com o [Interpretant Devlog 01](/pt/blog/interpretant-devlog-01). Explica onde o projeto de pesquisa começou: a pergunta, o primeiro corpus e a primeira metodologia para rastrear deriva semântica. Wittgenstein na introdução, TWEC na seção de metodologia. O estado atual do projeto está [no repositório](https://github.com/dovalization/interpretant).
 
 ---
 

@@ -28,12 +28,9 @@ Construí um exemplo concreto disso enquanto resolvia um problema de pai. A crec
 
 O app tem uma interface web. Interfaces web fazem requisições HTTP. Requisições HTTP podem ser inspecionadas.
 
-Abri o Chrome DevTools, entrei no app e observei a aba Network. Em poucos minutos o padrão ficou claro: toda ação disparava um `POST` para `/services/gateway.php` com um corpo JSON no formato `{"class": "...", "method": "...", "parameters": {...}}`. RPC sobre HTTP — sem REST, sem GraphQL, um único endpoint que despacha pelo nome do método.
+Abri o Chrome DevTools, entrei no app e observei a aba Network. Em poucos minutos o padrão ficou claro: toda ação disparava um `POST` para um único endpoint, com um corpo JSON que indica uma classe, um método e seus parâmetros. RPC sobre HTTP — sem REST, sem GraphQL, um único endpoint que despacha pelo nome do método.
 
-O login posta as credenciais em um endpoint separado. A resposta inclui um `registerCode` — identificador da escola usado em todas as chamadas seguintes. A partir daí, a API de notificações tem dois passos:
-
-1. `getNotificationContactsV2` — retorna a lista de canais (um por professora ou turma)
-2. `getNotificationsV2` — dado um ID de canal, retorna as mensagens
+O login devolve um identificador da escola, usado em todas as chamadas seguintes. A partir daí, a API de notificações tem dois passos: um retorna a lista de canais (um por professora ou turma), e o outro, dado um canal, retorna as mensagens.
 
 Cada mensagem tem um campo `mimeType`: `text/plain`, `application/pdf` ou `image/*`. A escola manda os três tipos.
 
@@ -41,24 +38,9 @@ Cada mensagem tem um campo `mimeType`: `text/plain`, `application/pdf` ou `image
 
 ## Uma descoberta inesperada
 
-Alguns cabeçalhos eram necessários para obter respostas válidas:
+Enquanto mapeava a API, também encontrei um problema na forma como o app lida com criptografia: a proteção dos dados de pais e alunos pode ser desligada pelo cliente. Deixo os detalhes de fora até o fornecedor corrigir, porque esse app carrega mensagens, fotos e registros médicos de crianças.
 
-```
-Content-Type: application/octet-stream
-No-Crypt: true
-Request-Type: parents
-Use-UTF8: true
-```
-
-O cabeçalho `No-Crypt: true` foi o mais revelador — e não de um jeito bom.
-
-O app tem um modo de transporte criptografado. Esse cabeçalho o desativa. O servidor aceita a instrução sem questionar e devolve JSON puro. Ou seja: o cliente decide se a criptografia acontece.
-
-Isso é uma falha séria de design. Criptografia de transporte de verdade é aplicada pelo servidor — o cliente não tem voz na decisão. Quando o cliente consegue desativar a criptografia com um cabeçalho, a criptografia é só fachada. Qualquer pessoa na mesma rede que conheça esse cabeçalho — descobrível em minutos pelo DevTools — consegue ler os dados em texto puro sem quebrar nada. Sem nenhuma chave.
-
-Todas as informações de pais e alunos que trafegam pelo app: mensagens, fotos, registros médicos, contatos, autorizações de saída. Acessíveis em texto puro para quem pedir educadamente ao servidor. A escola provavelmente acredita que os dados estão protegidos. Não estão.
-
-Estou reportando isso ao fornecedor. Se você desenvolve apps que lidam com dados de crianças: criptografia aplicada pelo servidor não é opcional.
+Se você desenvolve apps que lidam com dados de crianças: a criptografia tem que ser aplicada pelo servidor, nunca deixada a cargo do cliente.
 
 ---
 
@@ -172,13 +154,13 @@ Found 2 new message(s) from school
 Classifying with LLM...
 
 Actionable requests (1 found):
-  [Vicente] Trazer fraldas (due: 2026-04-17)
+  [Escola] Trazer fraldas (due: 2026-04-17)
     Boa tarde! Estamos precisando de mais fraldas...
 
 Created 1 Todoist task
 ```
 
-A outra mensagem — uma foto do Vicente fazendo algo com tinta — gerou `is_actionable: false` e foi ignorada.
+A outra mensagem — uma foto do meu filho fazendo algo com tinta — gerou `is_actionable: false` e foi ignorada.
 
 ---
 
@@ -186,7 +168,7 @@ A outra mensagem — uma foto do Vicente fazendo algo com tinta — gerou `is_ac
 
 O interessante nesse projeto não é o scraping. Fazer engenharia reversa em uma API RPC pelo DevTools é coisa de meia hora. O que importa é o design híbrido: onde a responsabilidade do LLM termina e a do código começa.
 
-O LLM lê a mensagem e entende que "enviar foto mãe e filho até sexta" é um prazo. Entende que "trazer fraldas" é um pedido para os pais, não um aviso geral. Entende que uma foto do Vicente pintando não precisa de nenhuma ação. Isso é compreensão de linguagem — onde o LLM realmente brilha.
+O LLM lê a mensagem e entende que "enviar foto mãe e filho até sexta" é um prazo. Entende que "trazer fraldas" é um pedido para os pais, não um aviso geral. Entende que uma foto dele pintando não precisa de nenhuma ação. Isso é compreensão de linguagem — onde o LLM realmente brilha.
 
 O LLM não decide quais datas estão no futuro. Não decide se duas tarefas são equivalentes. Não decide se o watermark deve avançar. Isso é raciocínio sobre dados estruturados — território do código. Mais rápido, sem custo por token, e com a mesma resposta toda vez.
 
