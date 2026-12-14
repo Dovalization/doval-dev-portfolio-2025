@@ -329,8 +329,6 @@ skills:
           desc: "Data versioning"
         - name: "Prefect"
           desc: "Pipeline orchestration"
-        - name: "PyTorch"
-          desc: "Model training"
     - key: devops
       title: "Reliability and infrastructure"
       icon: Settings
@@ -365,6 +363,8 @@ skills:
           desc: "Agent workflows"
         - name: "RAG and vector search"
           desc: "Retrieval-augmented generation"
+        - name: "PyTorch"
+          desc: "Model training"
         - name: "Langfuse"
           desc: "Tracing and evaluation"
         - name: "LLM-as-judge"

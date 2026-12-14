@@ -321,8 +321,6 @@ skills:
           desc: "Versionamento de dados"
         - name: "Prefect"
           desc: "Orquestração de pipelines"
-        - name: "PyTorch"
-          desc: "Treino de modelos"
     - key: devops
       title: "Confiabilidade e infraestrutura"
       icon: Settings
@@ -357,6 +355,8 @@ skills:
           desc: "Fluxos de agentes"
         - name: "RAG e busca vetorial"
           desc: "Geração aumentada por recuperação"
+        - name: "PyTorch"
+          desc: "Treino de modelos"
         - name: "Langfuse"
           desc: "Rastreamento e avaliação"
         - name: "LLM-as-judge"
