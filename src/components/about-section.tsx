@@ -27,9 +27,11 @@ export default function AboutSection({ data: aboutData }: { data: AboutData }) {
           </p>
         ))}
       </div>
-      <blockquote className="text-orange-secondary text-xl font-semibold">
-        &ldquo;{aboutData.quote}&rdquo;
-      </blockquote>
+      {aboutData.quote && (
+        <blockquote className="text-orange-secondary text-xl font-semibold">
+          &ldquo;{aboutData.quote}&rdquo;
+        </blockquote>
+      )}
     </section>
   );
 }

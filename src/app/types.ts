@@ -30,7 +30,7 @@ export const AboutSchema = z.object({
     height: z.number(),
   }),
   paragraphs: z.array(z.string()),
-  quote: z.string(),
+  quote: z.string().optional(),
 });
 
 // Core Values Schema
@@ -45,6 +45,7 @@ export const CoreValuesSchema = z.array(CoreValueSchema);
 // Work Section Schema
 export const ProjectSchema = z.object({
   title: z.string(),
+  role: z.string().optional(),
   description: z.string(),
   banner: z.object({
     url: z.string(),

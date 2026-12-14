@@ -4,9 +4,12 @@ import Image from "next/image";
 import { cn } from "@/lib/utils";
 import SectionDivider from "@/components/section-divider";
 import Pill from "@/components/pill";
-export default function Collapsible({ project }: {
+export default function Collapsible({
+  project,
+}: {
   project: {
     title: string;
+    role?: string;
     description: string;
     sections: {
       title: string;
@@ -26,7 +29,7 @@ export default function Collapsible({ project }: {
   return (
     <article
       className={cn(
-        "bg-dark-secondary overflow-hidden rounded-lg outline-4 outline-solid outline-transparent transition-all duration-300",
+        "bg-dark-secondary overflow-hidden rounded-lg outline-4 outline-transparent transition-all duration-300 outline-solid",
         {
           "shadow-xl outline-transparent": isOpen,
           "hover:outline-orange-secondary shadow-md": !isOpen,
@@ -42,7 +45,9 @@ export default function Collapsible({ project }: {
           },
         )}
         onClick={toggleCollapsible}
-        onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && toggleCollapsible()}
+        onKeyDown={(e) =>
+          (e.key === "Enter" || e.key === " ") && toggleCollapsible()
+        }
         role="button"
         tabIndex={0}
       >
@@ -85,9 +90,14 @@ export default function Collapsible({ project }: {
           <h3 className="text-light-primary text-3xl font-bold">
             {project.title}
           </h3>
+          {project.role && (
+            <p className="text-light-primary/80 text-sm font-medium">
+              {project.role}
+            </p>
+          )}
           {/* First paragraph from first section as intro */}
           <SectionDivider />
-          <p className="text-light-primary text-base max-w-3xl font-semibold">
+          <p className="text-light-primary max-w-3xl text-base font-semibold">
             {project.description}
           </p>
         </div>
