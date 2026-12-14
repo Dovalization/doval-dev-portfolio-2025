@@ -29,9 +29,9 @@ describe("Language Layout Validation", () => {
       const metadata = await generateMetadata({ params });
 
       expect(metadata).toEqual({
-        title: "doval.dev - Full-Stack Developer and Designer",
+        title: "doval.dev - Senior Full-Stack Product Engineer",
         description:
-          "Full-Stack Developer focused on Frontend — building fast, human-centered systems.",
+          "Senior full-stack product engineer with a master's in design. Interfaces that make complex systems understandable and easy to use.",
         generator: "Next.js",
       });
       expect(mockNotFound).not.toHaveBeenCalled();
@@ -44,9 +44,9 @@ describe("Language Layout Validation", () => {
       const metadata = await generateMetadata({ params });
 
       expect(metadata).toEqual({
-        title: "doval.dev - Desenvolvedor Full-Stack e Designer",
+        title: "doval.dev - Senior Full-Stack Product Engineer",
         description:
-          "Desenvolvedor Full-Stack focado em Frontend — construindo sistemas rápidos e centrados no humano.",
+          "Senior Full-Stack Product Engineer com mestrado em design. Interfaces que tornam sistemas complexos compreensíveis e fáceis de usar.",
         generator: "Next.js",
       });
       expect(mockNotFound).not.toHaveBeenCalled();

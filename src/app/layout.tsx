@@ -16,9 +16,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "doval.dev - Full-Stack Developer and Designer",
+  title: "doval.dev - Senior Full-Stack Product Engineer",
   description:
-    "Full-Stack Developer focused on Frontend — building fast, human-centered systems.",
+    "Senior full-stack product engineer with a master's in design. Interfaces that make complex systems understandable and easy to use.",
   generator: "Next.js",
   metadataBase: new URL("https://doval.dev"),
 };

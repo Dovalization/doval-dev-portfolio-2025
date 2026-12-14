@@ -40,6 +40,18 @@ describe("Collapsible", () => {
     expect(screen.getByText("A test project description")).toBeInTheDocument();
   });
 
+  it("renders the role line when provided", () => {
+    render(
+      <Collapsible
+        project={{ ...mockProject, role: "Senior Engineer · 2023 - 2025" }}
+      />,
+    );
+
+    expect(
+      screen.getByText("Senior Engineer · 2023 - 2025"),
+    ).toBeInTheDocument();
+  });
+
   it("starts in collapsed state", () => {
     render(<Collapsible project={mockProject} />);
 

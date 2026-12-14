@@ -2,11 +2,9 @@ hero:
   image:
     src: /images/about.png
     alt: Sobre Mim
-  headingTop: Desenvolvedor Full-stack
-  headingAccent: Transformando grandes ideias em tecnologia confiável
-  subheading: Desenvolvo ferramentas rápidas e intuitivas que eliminam barreiras e
-    ajudam equipes a focar no que importa. 8 anos criando soluções escaláveis,
-    do conceito à produção.
+  headingTop: Senior Full-Stack Product Engineer
+  headingAccent: Projetando e construindo software que faz sentido
+  subheading: Para quem usa e depende dele.
   ctas:
     - label: Ver meu trabalho
       href: "#work"
@@ -83,7 +81,8 @@ work:
     profunda, outros pediram pesquisa de UX cuidadosa, e alguns demandaram
     ambos. Veja como abordei esses desafios:"
   projects:
-    - title: Epic Games - Plataforma de Ferramentas Internas
+    - title: Epic Games - Epicenter, Plataforma de Ferramentas Internas
+      role: Engenheiro de Software Full-Stack Sênior · 2023 - 2025
       description: Desenvolvimento full-stack da plataforma centralizada de
         ferramentas internas da Epic, substituindo processos fragmentados por
         soluções escaláveis e consistentes.
@@ -104,7 +103,7 @@ work:
             sistemas existentes eram pouco confiáveis e exigiam fluxos de
             trabalho manuais extensos.
         - title: Minha abordagem
-          body: Como engenheiro full-stack em uma equipe ágil, trabalhei diretamente com
+          body: Como engenheiro full-stack sênior em uma equipe ágil, trabalhei diretamente com
             stakeholders para entender seus fluxos de trabalho e colaborei de
             perto com designers para implementar e refinar soluções. Meu
             background em design ajudou a comunicar melhor e a fazer a ponte
@@ -113,15 +112,22 @@ work:
             feedback, apoiado por testes e revisões de código para garantir
             confiabilidade.
         - title: Impacto
-          body: Entreguei ferramentas críticas, incluindo gerenciamento de cosméticos do
-            Fortnite, painéis de administração de jogadores e infraestrutura do
-            Epic Online Services (gerenciamento de usuários, organizações e
-            licenças), como parte da plataforma centralizada da Epic. A
-            migração para Next.js com Server Components reduziu os tempos de
-            carregamento em 50%, melhorando diretamente o fluxo de trabalho
-            diário de milhares de usuários internos. Minha experiência em
-            design resultou em transições mais fluidas entre design e
-            desenvolvimento e ciclos de iteração mais curtos.
+          body: O Epicenter passou de uma ferramenta para mais de 50 entre 2023 e 2025,
+            e construí ou trabalhei em várias das ferramentas centrais, liderando
+            duas delas. A biblioteca de cosméticos do Fortnite, que liderei desde o
+            início, virou a fonte única de mais de 20 mil itens, e os times de
+            direção de arte deixaram de cruzar fontes à mão. A ferramenta de
+            administração de jogadores substituiu um portal legado que editava
+            JSON direto. A ferramenta de gestão de organizações da EOS, que liderei
+            desde o MVP, atende times internos e clientes da EOS. A interface de
+            gestão de releases do chatbot permite que o time de suporte publique
+            releases sem depender dos devs. Também liderei a migração de dashboards
+            legados para o Epicenter e construí a biblioteca de componentes e a
+            documentação da plataforma, para que outros times construíssem suas
+            ferramentas com os mesmos padrões, e defini os padrões de arquitetura
+            frontend e de testes adotados por vários times de produto. Nesse
+            caminho, fiz mentoria de engenheiros júnior em system design, code
+            review e testes.
       stack:
         - React
         - TypeScript
@@ -133,6 +139,7 @@ work:
         - OpenTelemetry
         - Grafana
     - title: Horizon Chase 2 - Site de Marketing
+      role: Engenheiro de Software Frontend · 2021 - 2023
       description: Um site multilíngue de alta performance para a sequência da amada
         série de corridas Horizon Chase, criado para que editores de conteúdo
         não técnicos pudessem lançar campanhas rapidamente.
@@ -155,10 +162,11 @@ work:
             modelo mental deles e construí a arquitetura técnica em torno desses
             padrões.
         - title: Impacto
-          body: A equipe passou a lançar campanhas 3x mais rápido, sem precisar envolver
-            desenvolvedores. A performance otimizada (LCP < 2s) impulsionou um
-            crescimento de 38% no tráfego orgânico, além de permitir testes e
-            ajustes em tempo real.
+          body: Com o conteúdo no Prismic, a equipe de marketing passou a atualizar
+            páginas e lançar campanhas sem envolver desenvolvedores. O site teve
+            nota 96 de performance no Lighthouse, e o tráfego orgânico cresceu 38%
+            depois do lançamento. Além disso, a equipe passou a testar e ajustar
+            mensagens em tempo real.
       stack:
         - Next.js
         - React
@@ -168,6 +176,7 @@ work:
         - Otimização de Imagens
         - i18n
     - title: Aquiris Game Studio - Site Institucional
+      role: Engenheiro de Software Frontend · 2021 - 2023
       description: Um site moderno para apresentar o portfólio global de jogos do
         estúdio, com escalabilidade e suporte multilíngue.
       banner:
@@ -189,9 +198,8 @@ work:
             permitia contribuições de diferentes áreas sem perder consistência
             de marca.
         - title: Impacto
-          body: A nova presença digital fortaleceu negociações com publishers
-            internacionais e ajudou na atração de talentos seniores. Além disso,
-            a equipe passou a atualizar o portfólio de forma independente.
+          body: A equipe passou a atualizar o portfólio de forma independente, sem
+            depender de uma única pessoa.
       stack:
         - Next.js
         - React
@@ -201,6 +209,7 @@ work:
         - Otimização de Imagens
         - i18n
     - title: Wonderbox - Site de Marketing
+      role: Engenheiro de Software Frontend · 2021 - 2023
       description: Site de lançamento para jogo action-adventure, destacando
         criatividade, gameplay em diorama e recursos de comunidade.
       banner:
@@ -221,9 +230,8 @@ work:
             conteúdo da comunidade, mantendo carregamento rápido com otimização
             de imagens e melhorias progressivas.
         - title: Impacto
-          body: O site alcançou notas acima de 95 no Lighthouse em todas as métricas,
-            aumentou a visibilidade do jogo e se tornou referência para futuros
-            lançamentos do estúdio.
+          body: O site aumentou a visibilidade do jogo e apoiou o engajamento da
+            comunidade.
       stack:
         - HTML
         - CSS
@@ -232,7 +240,7 @@ work:
         - Otimização de Imagens
     - title: Projetos de Consultoria Independente (2017-2023)
       description: Construí soluções digitais para clientes de setores como saúde,
-        advocacia, esportes e hospitalidade.
+        jurídico, educação e arquitetura.
       banner:
         url: /images/projects/consulting-bg.png
         alt: Banner projetos consultoria independente
@@ -251,7 +259,7 @@ work:
             sentisse. Traduzi esses objetivos em decisões técnicas e de design,
             adaptando as mesmas ferramentas a contextos variados.
         - title: Impacto
-          body: Lancei mais de 10 sites em diferentes indústrias, cada um moldado às
+          body: Entreguei mais de 15 projetos web em diferentes indústrias, cada um moldado às
             necessidades específicas do público e às metas de negócio. Essa
             experiência me ensinou a entender rapidamente diferentes domínios e
             converter requisitos abstratos em soluções concretas.

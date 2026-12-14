@@ -2,11 +2,9 @@ hero:
   image:
     src: /images/about.png
     alt: About Me
-  headingTop: Full-stack Engineer
-  headingAccent: Turning ambitious visions into reliable technology
-  subheading: I create fast, intuitive tools that reduce friction and help teams
-    focus on what matters. 8 years building scalable solutions from concept to
-    production.
+  headingTop: Senior Full-Stack Product Engineer
+  headingAccent: Designing and building software that makes sense
+  subheading: For the people who use and rely on it.
   ctas:
     - label: See my work
       href: "#work"
@@ -27,7 +25,7 @@ about:
   paragraphs:
     - Hi! I'm Guilherme Doval—I turn ambitious visions into technology people
       can rely on.
-    - Eight years ago, I was building game worlds where every design decision
+    - I started out building game worlds where every design decision
       shaped how players experienced the gameplay. Today, I build web
       applications where every decision shapes how teams get work done. What
       connects them? Understanding that technology isn't just about
@@ -82,7 +80,8 @@ work:
     optimization, others needed careful UX research, and a few demanded both.
     Here's how I approached the challenges:"
   projects:
-    - title: Epic Games - Internal Business Tooling Platform
+    - title: Epic Games - Epicenter, Internal Tools Platform
+      role: Senior Full-Stack Software Engineer · 2023 - 2025
       description: Full-stack development of Epic's centralized internal business
         tooling platform, replacing fragmented processes with coherent, scalable
         solutions.
@@ -102,7 +101,7 @@ work:
             access to information and tools, but existing systems were
             unreliable and required extensive manual workflows.
         - title: My approach
-          body: As full-stack engineer on an agile team, I worked directly with
+          body: As a senior full-stack engineer on an agile team, I worked directly with
             stakeholders to understand their workflows, then collaborated
             closely with designers to implement and refine flows. Thanks to my
             design background, I was able to communicate more effectively and
@@ -111,14 +110,20 @@ work:
             gather stakeholder feedback, with extensive testing and code reviews
             to ensure team reliability.
         - title: Impact
-          body: Successfully delivered multiple mission-critical tools including Fortnite
-            cosmetics management, player admin systems, and Epic Online Services
-            infrastructure (user, organization, and license management) as part
-            of Epic's centralized tooling platform. A migration to Next.js with
-            Server Components reduced loading times by 50%, directly improving
-            daily workflows for thousands of internal users. My design
-            background enabled smoother design-to-development handoffs and
-            faster iteration cycles.
+          body: Epicenter grew from one tool to 50+ between 2023 and 2025, and I built
+            or worked on several of the tools at its core, leading two of them. The
+            Fortnite cosmetics library, which I led from the start, became the
+            single source of truth for 20,000+ items, so art direction teams
+            stopped cross-checking sources by hand. The player admin tool replaced
+            a legacy portal that edited raw JSON. The EOS organization management
+            tool, which I led from its MVP, serves internal teams and EOS clients.
+            The chatbot release management UI lets support staff ship releases
+            without waiting on developers. I also led the migration of legacy
+            dashboards into Epicenter and built the platform's component library
+            and documentation, so other teams could build their own tools on the
+            same patterns, and defined the frontend architecture and testing
+            patterns several product teams adopted. Along the way, I mentored
+            junior engineers on system design, code review and testing.
       stack:
         - React
         - TypeScript
@@ -130,6 +135,7 @@ work:
         - OpenTelemetry
         - Grafana
     - title: Horizon Chase 2 - Marketing Website
+      role: Frontend Software Engineer · 2021 - 2023
       description: A high-performance, multilingual marketing site for the sequel to
         the beloved Horizon Chase racing series, built for fast iteration by
         non-dev content editors.
@@ -154,10 +160,11 @@ work:
             matched their mental model, then built the technical architecture
             around those content patterns.
         - title: Impact
-          body: Marketing team now ships campaigns 3x faster without developer
-            involvement. The performance improvements (LCP < 2.0s) contributed
-            to 38% organic traffic growth, but more importantly, the team can
-            now iterate on messaging and test ideas in real-time.
+          body: With content in Prismic, the marketing team updates pages and launches
+            campaigns without developer involvement. The site scored 96 for
+            performance on Lighthouse, and organic traffic grew 38% after launch.
+            More importantly, the team can now iterate on messaging and test
+            ideas in real time.
       stack:
         - Next.js
         - React
@@ -167,6 +174,7 @@ work:
         - Image Optimization
         - i18n
     - title: Aquiris Game Studio - Institutional Website
+      role: Frontend Software Engineer · 2021 - 2023
       description: A modern studio site reflecting a global game portfolio, built for
         scalability and multilingual support.
       banner:
@@ -189,10 +197,8 @@ work:
             structure that let different team members contribute content while
             maintaining brand consistency.
         - title: Impact
-          body: The professional presence opened doors to larger publishing partnerships
-            and helped attract senior talent from major studios. More
-            importantly, the team can now maintain their portfolio without
-            bottlenecking on a single person.
+          body: The team can now maintain their portfolio without bottlenecking on a
+            single person.
       stack:
         - Next.js
         - React
@@ -202,6 +208,7 @@ work:
         - Image Optimization
         - i18n
     - title: Wonderbox - Marketing Website
+      role: Frontend Software Engineer · 2021 - 2023
       description: An action-adventure game site highlighting player creativity,
         diorama gameplay, and community sharing features.
       banner:
@@ -225,9 +232,7 @@ work:
             enhancement.
         - title: Impact
           body: Delivered a fast-loading, visually engaging site that increased game
-            visibility and supported community engagement. Site achieved 95+
-            Lighthouse scores across all metrics and became the template for
-            future game marketing sites at the studio.
+            visibility and supported community engagement.
       stack:
         - HTML
         - CSS
@@ -236,7 +241,7 @@ work:
         - Image Optimization
     - title: Independent Consulting Projects (2017-2023)
       description: Built digital presence solutions for clients across healthcare,
-        legal, hospitality, and sports industries.
+        legal, education, and architecture.
       banner:
         url: /images/projects/consulting-bg.png
         alt: Independent consulting projects banner
@@ -259,7 +264,7 @@ work:
             adapting the same technical tools to different content strategies
             and user experiences.
         - title: Impact
-          body: Successfully launched 10+ sites across diverse industries, each tailored
+          body: Delivered 15+ web projects across diverse industries, each tailored
             to their specific audience needs and business goals. This experience
             taught me how to rapidly understand different domain contexts and
             translate abstract business requirements into concrete technical

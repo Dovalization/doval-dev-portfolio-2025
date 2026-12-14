@@ -46,6 +46,7 @@ const contentSchemaFields = {
     projects: fields.array(
       fields.object({
         title: fields.text({ label: "Title" }),
+        role: fields.text({ label: "Role and dates (optional)" }),
         description: fields.text({ label: "Description", multiline: true }),
         banner: fields.object({
           url: fields.text({ label: "Banner URL" }),
