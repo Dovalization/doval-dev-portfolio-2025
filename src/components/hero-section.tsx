@@ -23,10 +23,10 @@ export default function HeroSection({ data: hero }: { data: HeroData }) {
       <section className="container mx-auto flex min-h-[calc(100vh-5rem)] flex-col items-center justify-center gap-6 overflow-hidden px-4 py-8 text-center sm:gap-8 sm:px-6">
         <ParticleBackground isVisible={isHeroVisible} />
         <h1 className="leading-tight font-black text-shadow-black text-shadow-sm">
-          <span className="block text-3xl sm:whitespace-nowrap md:text-4xl lg:text-5xl xl:text-6xl">
+          <span className="block text-3xl sm:text-4xl sm:whitespace-nowrap md:text-5xl lg:text-6xl xl:text-7xl">
             {hero.headingTop}
           </span>
-          <span className="text-orange-secondary inline-block max-w-full text-2xl leading-tight sm:max-w-[90%] md:max-w-[85%] md:text-3xl lg:max-w-[80%] lg:text-4xl xl:text-5xl">
+          <span className="text-orange-secondary inline-block max-w-full text-2xl leading-tight sm:max-w-[90%] sm:text-3xl md:max-w-[85%] md:text-4xl lg:max-w-[80%] lg:text-5xl xl:text-6xl">
             {hero.headingAccent}
           </span>
         </h1>
