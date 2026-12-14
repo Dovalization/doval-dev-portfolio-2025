@@ -71,4 +71,12 @@ describe("ContactSection", () => {
     expect(cv).toHaveAttribute("target", "_blank");
     expect(cv).not.toHaveAttribute("rel");
   });
+
+  it("serves the Portuguese CV on the Portuguese page", () => {
+    render(<ContactSection data={mockData} locale="pt" />);
+
+    const cv = screen.getByRole("link", { name: /download cv/i });
+
+    expect(cv).toHaveAttribute("href", "/guilherme-doval-cv-pt.pdf");
+  });
 });

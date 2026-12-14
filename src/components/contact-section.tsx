@@ -2,7 +2,12 @@ import { Linkedin, Mail, GitHub, Download } from "react-feather";
 import Link from "next/link";
 import type { ComponentPropsWithoutRef } from "react";
 import type React from "react";
-import { ContactData } from "@/app/types";
+import type { ContactData, Locale } from "@/app/types";
+
+const CV_PATHS: Record<Locale, string> = {
+  en: "/guilherme-doval-cv.pdf",
+  pt: "/guilherme-doval-cv-pt.pdf",
+};
 
 function ContactLink({
   href,
@@ -30,8 +35,10 @@ function ContactLink({
 
 export default function ContactSection({
   data: contactData,
+  locale = "en",
 }: {
   data: ContactData;
+  locale?: Locale;
 }) {
   return (
     <section id="contact" className="scroll-mt-20 pb-16 sm:px-6">
@@ -43,7 +50,7 @@ export default function ContactSection({
 
         <div className="flex flex-wrap justify-center gap-4 font-mono font-bold">
           <ContactLink href={`mailto:${contactData.email}`} icon={Mail} label={contactData.links.email} />
-          <ContactLink href="/guilherme-doval-cv.pdf" icon={Download} label={contactData.links.downloadCv} target="_blank" download />
+          <ContactLink href={CV_PATHS[locale]} icon={Download} label={contactData.links.downloadCv} target="_blank" download />
           <ContactLink href={contactData.social.linkedin} icon={Linkedin} label={contactData.links.linkedin} />
           <ContactLink href={contactData.social.github} icon={GitHub} label={contactData.links.github} />
         </div>

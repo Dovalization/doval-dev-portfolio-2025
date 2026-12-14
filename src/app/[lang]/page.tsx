@@ -26,7 +26,7 @@ export default async function HomePage({
       <CoreValuesSection data={dict.coreValues} />
       <WorkSection data={dict.work} />
       <SkillsSection data={dict.skills} />
-      <ContactSection data={dict.contact} />
+      <ContactSection data={dict.contact} locale={locale} />
     </div>
   );
 }
