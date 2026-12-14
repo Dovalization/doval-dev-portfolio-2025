@@ -50,11 +50,8 @@ coreValues:
       agir de forma independente.
     icon: Unlock
 work:
-  title: Meu trabalho
-  description: "Cada projeto me ensinou algo diferente sobre traduzir a visão de
-    stakeholders em sistemas funcionais. Alguns exigiram otimização técnica
-    profunda, outros pediram pesquisa de UX cuidadosa, e alguns demandaram
-    ambos. Veja como abordei esses desafios:"
+  title: "Trabalhos selecionados"
+  description: "Projetos selecionados da Epic Games, da Aquiris e de clientes: o problema, como abordei e o que mudou."
   projects:
     - title: Epic Games - Epicenter, Plataforma de Ferramentas Internas
       role: Engenheiro de Software Full-Stack Sênior · 2023 - 2025
@@ -244,10 +241,7 @@ work:
         - i18n
 skills:
   title: Habilidades & Ferramentas
-  description: Minha combinação de sensibilidade em design e fundamentos sólidos
-    de engenharia permite prototipar ideias rapidamente e escalá-las com
-    eficiência. Cada habilidade se conecta às demais para criar software
-    eficiente e amigável.
+  description: "Sensibilidade de design aliada a fundamentos sólidos de engenharia, para prototipar ideias rapidamente e depois construí-las para durar."
   sections:
     - key: languages
       title: "Linguagens"
@@ -367,10 +361,7 @@ skills:
           desc: "Programação com agentes"
 contact:
   title: Vamos trabalhar juntos
-  description: Ajudo equipes a criar tecnologia confiável, entendendo como os
-    usuários realmente pensam e trabalham. Se sua empresa enfrenta desafios
-    complexos de interface ou precisa melhorar a colaboração entre stakeholders
-    e desenvolvedores, vamos conversar.
+  description: "Estou aberto a vagas sênior de full-stack e a projetos selecionados sob contrato. Ajudo equipes a construir produtos em que as pessoas confiam, da interface aos sistemas por trás dela. Se isso combina com o seu time, vamos conversar."
   email: doval.guilherme94@gmail.com
   social:
     linkedin: https://linkedin.com/in/dovalization
@@ -383,17 +374,14 @@ contact:
   lookingFor:
     title: O que estou procurando
     items:
-      - title: Organizações construindo interfaces complexas
-        description: que exigem alto desempenho técnico sem abrir mão de uma experiência
-          intuitiva
-      - title: Empresas com visões de produto ambiciosas
-        description: que precisam equilibrar a psicologia do usuário com restrições técnicas
-      - title: Equipes construindo produtos com IA
-        description: que precisam de engenheiros capazes de entregar tanto os sistemas
-          de IA quanto as interfaces que os tornam utilizáveis
-      - title: Equipes construindo ferramentas
-        description: onde a adoção do usuário depende da aplicação de boas práticas de
-          usabilidade
+      - title: "Times de produto construindo interfaces complexas"
+        description: "em que desempenho e usabilidade importam igualmente"
+      - title: "Ferramentas internas e plataformas"
+        description: "das quais muitos times dependem todos os dias"
+      - title: "Produtos com IA"
+        description: "que precisam de um engenheiro que construa tanto os recursos de IA quanto a interface em volta deles"
+      - title: "Times em que engenharia e design trabalham juntos"
+        description: "da descoberta ao lançamento"
 navigation:
   navItems:
     - href: "#about"

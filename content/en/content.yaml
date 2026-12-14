@@ -50,11 +50,8 @@ coreValues:
       independently.
     icon: Unlock
 work:
-  title: My work
-  description: "Each project taught me something different about translating
-    stakeholder vision into working systems. Some required deep technical
-    optimization, others needed careful UX research, and a few demanded both.
-    Here's how I approached the challenges:"
+  title: "Selected work"
+  description: "Selected projects from Epic Games, Aquiris and client work: the problem, how I approached it, and what changed."
   projects:
     - title: Epic Games - Epicenter, Internal Tools Platform
       role: Senior Full-Stack Software Engineer · 2023 - 2025
@@ -252,10 +249,7 @@ work:
         - i18n
 skills:
   title: Skills & tools
-  description: My unique skill set and approach comes from pairing design
-    sensibility with solid engineering principles — I can prototype ideas
-    quickly, then build them to scale. Each skill connects to the others in
-    service of creating software that is effective and user-friendly.
+  description: "Design sensibility paired with solid engineering, so I can prototype ideas quickly and then build them to last."
   sections:
     - key: languages
       title: "Languages"
@@ -375,10 +369,7 @@ skills:
           desc: "Agentic coding"
 contact:
   title: Let's work together
-  description: I help teams build technology that people rely on by understanding
-    how users actually think and work. If you're tackling complex interface
-    challenges or want to improve how stakeholders and developers collaborate,
-    let's talk.
+  description: "I'm open to senior full-stack roles and selected contract work. I help teams build products people rely on, from the interface to the systems behind it. If that sounds like your team, let's talk."
   email: doval.guilherme94@gmail.com
   social:
     linkedin: https://linkedin.com/in/dovalization
@@ -391,15 +382,14 @@ contact:
   lookingFor:
     title: What I'm looking for
     items:
-      - title: Organizations building complex interfaces
-        description: that need both technical performance and intuitive user experience
-      - title: Companies tackling ambitious product visions
-        description: that require balancing user psychology with technical constraints
-      - title: Teams building AI-powered products
-        description: that need engineers who can ship both the AI systems and the
-          interfaces that make them usable
-      - title: Teams building tools
-        description: where user adoption depends on understanding usability best practices
+      - title: "Product teams building complex interfaces"
+        description: "where performance and usability both matter"
+      - title: "Internal tools and platforms"
+        description: "that many teams depend on every day"
+      - title: "AI products"
+        description: "that need one engineer to build both the AI features and the interface around them"
+      - title: "Teams where engineers and designers work closely"
+        description: "from discovery to release"
 navigation:
   navItems:
     - href: "#about"
